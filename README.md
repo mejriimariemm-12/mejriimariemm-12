@@ -1,17 +1,30 @@
-back to edit
+# Hi 👋, I'm Mariem Mejri
 
-copied
+### Data Science & Artificial Intelligence Engineer
 
-download markdown
+I'm an AI Engineer with a background in Data Science and Artificial Intelligence, interested in developing intelligent solutions and leveraging data to solve real-world problems.
 
-download backup
+I'm particularly interested in Artificial Intelligence, Machine Learning, Generative AI, and data-driven technologies.
 
-preview
-<h1 align="center">Hi 👋, I'm mariem mejri</h1>
-<h3 align="center">Data Science and Artificial Intelligence Engineer</h3>
+### 💻 Technical Skills
 
-- 📫 How to reach me **mejrimeriem805@gmail.com**
+- **Programming:** Python, SQL, JavaScript
+- **Artificial Intelligence:** Machine Learning, Deep Learning, NLP
+- **Generative AI:** Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Text-to-SQL
+- **Frameworks & Tools:** FastAPI, LangGraph, React
+- **Databases:** PostgreSQL, pgvector
+- **Development:** Git, REST APIs
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+### 🎯 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Generative AI and LLM-based applications
+- Natural Language Processing
+- Data Science & Data Engineering
+- Intelligent Automation
+
+### 📫 Connect with Me
+
+- **Email:** mejrimeriem805@gmail.com
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/)
+- **GitHub:** [My GitHub Profile](https://github.com/)
